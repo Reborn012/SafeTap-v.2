@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Safety Button</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="tabs">
+    <button id="helpTab" class="tab active">Help</button>
+    <button id="settingsTab" class="tab">Settings</button>
+  </div>
+
+  <div id="helpSection" class="section">
+    <h1>Need Help?</h1>
+    <button id="helpButton">HELP ME</button>
+    <canvas id="confettiCanvas"></canvas>
+    <p>Your message will be sent to your saved contact.</p>
+  </div>
+
+  <div id="settingsSection" class="section hidden">
+    <h2>Set Contact</h2>
+    <input type="text" id="contactInput" placeholder="Email or phone number">
+    <button id="saveContact">Save Contact</button>
+    <p class="note">Enter an email (like parent@example.com) or phone number.</p>
+  </div>
+
+  <audio id="ding" src="ding.mp3" preload="auto"></audio>
+  <script src="popup.js"></script>
+</body>
+</html>

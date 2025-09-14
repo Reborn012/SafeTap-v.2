@@ -1,0 +1,80 @@
+body {
+  text-align: center;
+  font-family: sans-serif;
+  width: 260px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 10px;
+}
+
+.tab {
+  flex: 1;
+  padding: 6px;
+  cursor: pointer;
+  background: #eee;
+  border: none;
+  border-bottom: 2px solid transparent;
+  font-weight: bold;
+}
+
+.tab.active {
+  background: #fff;
+  border-bottom: 2px solid #e63946;
+}
+
+.section.hidden {
+  display: none;
+}
+
+#helpButton {
+  width: 100%;
+  height: 100px;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+  box-shadow: 0px 10px 60px rgba(193, 111, 15, 0.8);
+  background: radial-gradient(ellipse 44.19% 238.39% at 96.59% 31.25%, rgba(255, 255, 255, 0.30) 0%, rgba(255, 255, 255, 0) 100%),
+              radial-gradient(ellipse 55.34% 182.56% at 5.68% 100%, rgba(246, 250, 34, 0.51) 0%, rgba(255, 158, 69, 0) 100%),
+              radial-gradient(ellipse 78.13% 352.20% at -10.23% 35.94%, rgba(38, 0, 0, 0.92) 21%, rgba(225, 27, 84, 0.42) 100%),
+              radial-gradient(ellipse 183.82% 179.84% at 96.59% -90.62%, rgba(225, 27, 84, 0.86) 55%, rgba(255, 193, 7, 0.38) 100%),
+              #FFF500;
+  transition: transform 0.2s ease;
+}
+
+#helpButton:hover {
+  transform: scale(1.05);
+}
+
+#contactInput {
+  width: 90%;
+  padding: 6px;
+  margin-top: 10px;
+  border: 1px solid #999;
+  border-radius: 6px;
+}
+
+#saveContact {
+  margin-top: 10px;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.note {
+  font-size: 12px;
+  color: #555;
+  margin-top: 8px;
+}
+
+#confettiCanvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
